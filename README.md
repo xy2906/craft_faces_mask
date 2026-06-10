@@ -3,6 +3,8 @@
 An interactive web experience: browse culturally-rooted craft "faces" with hand
 gestures, try one on as a live AR mask, and snap a photo to share.
 
+**Live Demo:** [craft-faces.vercel.app](https://craft-faces.vercel.app)
+
 ## Status: Phase 1.5 + Phase 2 — full gesture flow + photo capture
 
 Flow: Welcome → onboarding (teaches each gesture + meaning) → gallery → try-on → photo.
