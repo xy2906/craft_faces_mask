@@ -17,26 +17,6 @@ Gestures:
 Photo: captured to a canvas with a baked watermark, then Download (→ Downloads folder),
 Share (Web Share API), Retake, or New face. Voice works in Chrome/Edge only.
 
-## Admin panel (no-code content editor)
-
-Open **`/?admin`** (or the ⚙ Admin link on the welcome screen). Password: `craft-admin`.
-Edit the site title, welcome text, theme colors, and manage series + faces (upload
-images, write stories/credits, drag the Size/Vertical sliders to fit each mask). **Save**
-stores changes in this browser; **Export JSON** downloads the catalog. Reload the app to
-see changes.
-
-Note: storage is per-browser for now (localStorage). At deploy, this moves to Supabase so
-edits publish to the live site for all visitors, with real login. The current password is
-a simple local gate, not real security.
-
-### Mask fit / eye alignment
-
-Each mask is pinned by a **similarity transform** that maps the mask's two declared
-eye-points onto the user's real eyes — so the holes always sit on the eyes, for any mask.
-In the admin, click **👁 Eyes** on a face and drag the two dots onto that mask's eye
-openings. Uploads get an auto-estimated starting guess; real masks usually need a quick
-drag to line up exactly. The Size/Vertical sliders are optional fine-tuning.
-
 ## How to run it on your laptop
 
 1. Open the **Terminal** app.

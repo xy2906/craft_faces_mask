@@ -319,7 +319,6 @@ export default function App() {
                   Your video stays on <strong>your device</strong> and is never uploaded.
                 </p>
                 <button className="btn" onClick={start}>Start camera</button>
-                <a className="link admin-link" href="?admin">⚙ Admin</a>
               </>
             )}
           </div>
