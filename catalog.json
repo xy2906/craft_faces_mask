@@ -1,0 +1,163 @@
+{
+  "theme": {
+    "primaryColor": "#19e3ff",
+    "secondaryColor": "#7c5cff",
+    "backgroundColor": "#0a0e14",
+    "textColor": "#eef3f8",
+    "siteTitle": "Craft Faces",
+    "welcomeText": "Show your different faces with a wave magic"
+  },
+  "series": [
+    {
+      "id": "craft-faces-series-1",
+      "name": "Craft Faces",
+      "description": "",
+      "faces": [
+        {
+          "id": "fox-2",
+          "title": "Fox 2",
+          "imageUrl": "/faces/fox-2.png",
+          "story": "",
+          "artist": "",
+          "credit": "",
+          "anchor": {
+            "eyeL": {
+              "x": 0.3370962386757103,
+              "y": 0.5506015905389808
+            },
+            "eyeR": {
+              "x": 0.6608958244399121,
+              "y": 0.5526253379500071
+            },
+            "nose": {
+              "x": 0.5010197789688374,
+              "y": 0.6538127085013202
+            },
+            "scale": 1,
+            "offsetY": 0
+          }
+        },
+        {
+          "id": "butterfly",
+          "title": "Butterfly",
+          "imageUrl": "/faces/butterfly.png",
+          "story": "",
+          "artist": "",
+          "credit": "",
+          "anchor": {
+            "eyeL": {
+              "x": 0.3836424291293143,
+              "y": 0.36239308131353853
+            },
+            "eyeR": {
+              "x": 0.6244683710414394,
+              "y": 0.3644168287245648
+            },
+            "nose": {
+              "x": 0.5070910212019162,
+              "y": 0.435247988110484
+            },
+            "scale": 1,
+            "offsetY": 0
+          }
+        },
+        {
+          "id": "peach-blossom",
+          "title": "Peach Blossom",
+          "imageUrl": "/faces/peach-blossom.png",
+          "story": "",
+          "artist": "",
+          "credit": "",
+          "anchor": {
+            "eyeL": {
+              "x": 0.3128112697433951,
+              "y": 0.5586965801830859
+            },
+            "eyeR": {
+              "x": 0.6851807933722273,
+              "y": 0.5667915698271909
+            },
+            "nose": {
+              "x": 0.5010197789688374,
+              "y": 0.6720264352005565
+            },
+            "scale": 1,
+            "offsetY": 0
+          }
+        },
+        {
+          "id": "peacock",
+          "title": "Peacock",
+          "imageUrl": "/faces/peacock.png",
+          "story": "",
+          "artist": "",
+          "credit": "",
+          "anchor": {
+            "eyeL": {
+              "x": 0.31685876456544765,
+              "y": 0.6254802447469525
+            },
+            "eyeR": {
+              "x": 0.6952995304273585,
+              "y": 0.6275039921579788
+            },
+            "nose": {
+              "x": 0.5091147686129425,
+              "y": 0.7286913627092918
+            },
+            "scale": 1,
+            "offsetY": 0
+          }
+        },
+        {
+          "id": "warrior",
+          "title": "Warrior",
+          "imageUrl": "/faces/warrior.png",
+          "story": "",
+          "artist": "",
+          "credit": "",
+          "anchor": {
+            "eyeL": {
+              "x": 0.3714999446631567,
+              "y": 0.5607203275941122
+            },
+            "eyeR": {
+              "x": 0.6264921184524657,
+              "y": 0.5607203275941122
+            },
+            "nose": {
+              "x": 0.5030435263798637,
+              "y": 0.6457177188572152
+            },
+            "scale": 1,
+            "offsetY": 0
+          }
+        },
+        {
+          "id": "antelope",
+          "title": "Antelope",
+          "imageUrl": "/faces/antelope.png",
+          "story": "",
+          "artist": "",
+          "credit": "",
+          "anchor": {
+            "eyeL": {
+              "x": 0.35935746019699916,
+              "y": 0.5627440750051385
+            },
+            "eyeR": {
+              "x": 0.6305396132745181,
+              "y": 0.5647678224161646
+            },
+            "nose": {
+              "x": 0.4989960315578112,
+              "y": 0.6700026877895303
+            },
+            "scale": 1,
+            "offsetY": 0
+          }
+        }
+      ]
+    }
+  ]
+}

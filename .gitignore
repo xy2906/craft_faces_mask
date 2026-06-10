@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+tsconfig.tsbuildinfo
+Craft faces.mp4
+*.docx
+mask pictures/
+

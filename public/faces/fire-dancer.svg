@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" width="400" height="520">
+  <path fill-rule="evenodd" fill="#9b2226" stroke="#001219" stroke-width="6"
+    d="M200,18 C300,18 352,92 352,205 C352,345 282,502 200,502 C118,502 48,345 48,205 C48,92 100,18 200,18 Z M156,205 m-30,0 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z M244,205 m-30,0 a30,30 0 1,0 60,0 a30,30 0 1,0 -60,0 Z"/>
+  <rect x="74" y="66" width="252" height="30" rx="8" fill="#e9d8a6"/>
+  <circle cx="120" cy="81" r="7" fill="#001219"/><circle cx="200" cy="81" r="7" fill="#001219"/><circle cx="280" cy="81" r="7" fill="#001219"/>
+  <path d="M200,232 L180,300 L220,300 Z" fill="#001219" opacity="0.85"/>
+  <rect x="162" y="350" width="76" height="16" rx="8" fill="#001219"/>
+  <path d="M100,288 l16,12 l-16,12" stroke="#e9d8a6" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M300,288 l-16,12 l16,12" stroke="#e9d8a6" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <path d="M150,425 Q200,455 250,425" stroke="#e9d8a6" stroke-width="8" fill="none" stroke-linecap="round"/>
+</svg>
